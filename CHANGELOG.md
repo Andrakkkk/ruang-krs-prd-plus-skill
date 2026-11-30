@@ -1,5 +1,13 @@
 # Changelog Ruang KRS
 
+## 30 November 2026 · Presentasi progres Worksheet 12
+
+- Menampilkan seluruh PRD versi 1.1 di README beserta tautan demo, source code, dan changelog.
+- Mengaktifkan deployment GitHub Pages dari cabang `main` untuk aplikasi di folder `ruang-krs/`.
+- Memeriksa demo publik di Chrome pada lebar 360 px. Filter semester dan nilai, penguncian kelas bernilai A, pengembalian fokus dari silabus, dan penyimpanan hasil hingga muat ulang lulus.
+- Melengkapi UX Skill dengan prosedur desain, aturan filter dan riwayat nilai, serta skenario verifikasi katalog dan dialog silabus.
+
+
 ## 24 November 2026 · Penawaran semester ganjil dan riwayat nilai
 
 - Memperluas katalog menjadi 26 mata kuliah dengan 234 kelas A–I untuk mahasiswa semester 7. Kelas lama tetap dapat diakses melalui tautan dan draf tersimpan.
