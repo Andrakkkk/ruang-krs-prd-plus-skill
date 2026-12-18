@@ -224,7 +224,9 @@ Kata kunci tetap tersedia selama pengguna berpindah layar dalam halaman yang sam
 
 ## **10.1 Summary Display**
 
-Navigasi menampilkan total draf dibanding batas 24 SKS. Panel desktop merangkum kelas di draf. Tinjau KRS menampilkan daftar pilihan, jumlah kelas, dan total SKS dibanding batas. Layar Hasil menampilkan kelas, hari, jam, jumlah kelas, dan total SKS yang telah tersimpan.
+Navigasi menampilkan **Draf saat ini** dan batas 24 SKS selama pemilihan dan peninjauan. Panel desktop merangkum kelas di draf. Pada layar Hasil, navigasi menampilkan **Hasil tersimpan** beserta total dari daftar hasil. Ringkasan dan navigasi pada layar ini menggunakan sumber data yang sama. Tautan Tinjau KRS tetap menyebut total draf saat dibaca dengan pembaca layar.
+
+Jika jadwal bentrok, tampilkan rentang penuh kelas di draf dan beri label **Waktu bentrok** pada irisannya. Ketika mengganti kelas, tampilkan identitas serta jadwal lengkap untuk **Semula** dan **Pengganti** sebelum tombol konfirmasi.
 
 ## **10.2 Submission and Result**
 

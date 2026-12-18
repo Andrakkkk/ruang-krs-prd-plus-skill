@@ -57,14 +57,16 @@
       else link.removeAttribute('aria-current');
       if (link.dataset.nav === 'tinjau') link.setAttribute('aria-label', `Tinjau KRS, ${draftCredits} dari ${creditLimit} SKS simulasi`);
     });
-    count.textContent = `${draftCredits} / ${creditLimit} SKS`;
+    const showResult = route.page === 'hasil';
+    document.getElementById('credits-label').textContent = showResult ? 'Hasil tersimpan' : 'Draf saat ini';
+    count.textContent = showResult ? `${totalCredits(result)} SKS` : `${draftCredits} / ${creditLimit} SKS`;
 
     main.innerHTML = `${storageNotice ? `<p class="inline-alert storage-alert" id="storage-notice" role="status" tabindex="-1">${storageNotice}</p>` : ''}
       ${route.missing ? '<p class="inline-alert storage-alert">Tautan tersebut tidak ditemukan. Penawaran mata kuliah ditampilkan.</p>' : ''}
       ${screens[route.page](viewState)}`;
 
     const pageTitle = route.option ? fullName(route.option) : document.getElementById('page-heading').textContent;
-    document.title = `${pageTitle} Â· Ruang KRS`;
+    document.title = `${pageTitle} · Ruang KRS`;
     if (focusId) document.getElementById(focusId)?.focus({ preventScroll: true });
   }
 

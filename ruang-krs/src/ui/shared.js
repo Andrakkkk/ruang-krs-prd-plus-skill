@@ -60,7 +60,8 @@
       return statusBox('attention', 'Bentrok dengan draf KRS', `<ul class="conflict-list">
         ${status.overlaps.map(({ item, start, end }) => `<li>
           <strong>${fullName(item)}</strong><br>
-          ${option.day} <span class="time">${start}–${end} WIB</span>
+          ${schedule(item)}<br>
+          <strong>Waktu bentrok</strong> <span class="time">${start}–${end} WIB</span>
         </li>`).join('')}
       </ul>`);
     }

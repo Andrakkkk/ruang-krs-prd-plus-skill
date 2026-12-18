@@ -1,5 +1,12 @@
 # Changelog Ruang KRS
 
+## 18 Desember 2026 · Evaluasi antarmuka dan perbandingan
+
+- Menambahkan konteks waktu pada pesan bentrok dan dua jadwal pada konfirmasi penggantian kelas.
+- Menyamakan total di navigasi halaman Hasil dengan ringkasan tersimpan. Memperbaiki karakter pemisah di judul dan catatan halaman.
+- Memeriksa bentrok UX301-A dengan UX302-A, penggantian UX302-F ke UX302-B, dan hasil 6 SKS setelah muat ulang pada tampilan 360 piksel. Memeriksa total pada desktop 1280 piksel. Cakupan meliputi bagian utama AC03-01, AC03-03 dan AC06-01. Skenario lain tidak diuji ulang secara menyeluruh.
+- Menambahkan [perbandingan kedua versi](PERBANDINGAN.md) dan [instrumen serta evaluasi UX](pengujian-ux/). Pemeriksaan ini belum mengukur pengalaman mahasiswa.
+
 ## 30 November 2026 · Presentasi progres Worksheet 12
 
 - Menampilkan seluruh PRD versi 1.1 di README beserta tautan demo, source code, dan changelog.

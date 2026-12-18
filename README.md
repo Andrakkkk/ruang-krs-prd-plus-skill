@@ -2,7 +2,9 @@
 
 [Demo web](https://andrakkkk.github.io/ruang-krs-prd-plus-skill/ruang-krs/) · [Source code](ruang-krs/) · [Changelog](CHANGELOG.md) · [UX Skill](.agents/skills/rancang-krs-mobile/SKILL.md) · [Panduan agen](AGENTS.md)
 
-Prototipe ini membantu mahasiswa membandingkan jadwal kelas, menyusun draf hingga 24 SKS, dan menyimpan hasil simulasi KRS. Dokumen ini memuat kebutuhan produk untuk progres Worksheet 12.
+Prototipe ini membantu mahasiswa membandingkan jadwal kelas, menyusun draf hingga 24 SKS, dan menyimpan hasil simulasi KRS.
+
+**Worksheet 13** · [Perbandingan PRD Only dan PRD + UX Skill](PERBANDINGAN.md) · [Pengujian UX](pengujian-ux/) · [Dokumen eksperimen](#dokumen-eksperimen)
 
 ## Product Requirements Document
 
@@ -198,6 +200,8 @@ Untuk demonstrasi utama, pilih Rekayasa Interaksi A. Analisis Data A bertumpang 
 | [Spesifikasi interaksi](INTERACTION-SPEC.md) | Perilaku pemilihan kelas, umpan balik, dan pemulihan kesalahan |
 | [Kriteria penerimaan](ACCEPTANCE-CRITERIA.md) | Skenario dan hasil yang harus diperiksa |
 | [Panduan agen AI](AGENTS.md) | Urutan membaca spesifikasi, mengerjakan perubahan, dan melaporkan hasil uji |
+| [Perbandingan kedua versi](PERBANDINGAN.md) | Perbedaan pengembangan, alur, dan bukti tampilan yang diuji |
+| [Pengujian UX](pengujian-ux/) | Kuesioner, status respons, analisis UX dan rencana validasi |
 
 [Skill Rancang KRS Mobile](.agents/skills/rancang-krs-mobile/SKILL.md) · [Catatan perubahan](CHANGELOG.md)
 

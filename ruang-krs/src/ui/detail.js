@@ -20,7 +20,9 @@
       const confirmLabel = status.replacement ? 'Ya, ganti kelas' : 'Ya, tambahkan';
       return `<div class="class-confirmation" role="group" aria-labelledby="class-confirmation-heading">
         <p id="class-confirmation-heading"><strong>Konfirmasi ${status.replacement ? 'penggantian' : 'penambahan'} kelas</strong></p>
-        <p>${fullName(option)} · ${schedule(option)}</p>
+        ${status.replacement ? `<p><strong>Semula</strong><br>${fullName(status.replacement)} · ${schedule(status.replacement)}</p>
+        <p><strong>Pengganti</strong><br>${fullName(option)} · ${schedule(option)}</p>` :
+        `<p>${fullName(option)} · ${schedule(option)}</p>`}
         <div class="actions">
           <button class="button button-primary" id="confirm-class" type="button" ${submitting ? 'disabled' : ''}>${confirmLabel} ${arrow()}</button>
           <button class="button button-secondary" id="cancel-class" type="button">Batal</button>
