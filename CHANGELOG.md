@@ -1,5 +1,9 @@
 # Changelog Ruang KRS
 
+## 19 Desember 2026 · Indeks penilaian akhir
+
+- Menambahkan [indeks poin 4.1–4.10](README.md#penilaian-akhir-worksheet-13) di awal README agar pembaca dapat langsung membuka PRD, spesifikasi UX, kode sumber, demo, dan perbandingan kedua versi.
+
 ## 19 Desember 2026 · Hasil pengujian Worksheet 13
 
 - Menautkan [laporan akhir](https://drive.google.com/file/d/1a4-Em8VRSjcdbxstBhQ6y27c3b2ZWd_f/view) dan [bukti penyebaran](https://drive.google.com/file/d/1muQc_L1yTmdK-dJQ3GavgGfRErexQg8z/view) dari indeks pengujian.

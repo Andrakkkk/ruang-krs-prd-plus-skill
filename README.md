@@ -1,10 +1,31 @@
 # Ruang KRS — PRD + UX Skill
 
-[Demo web](https://andrakkkk.github.io/ruang-krs-prd-plus-skill/ruang-krs/) · [Source code](ruang-krs/) · [Changelog](CHANGELOG.md) · [UX Skill](.agents/skills/rancang-krs-mobile/SKILL.md) · [Panduan agen](AGENTS.md)
+Ruang KRS membantu mahasiswa UMM membandingkan jadwal, menghindari bentrok, dan menyusun rencana studi hingga 24 SKS melalui ponsel.
 
-Prototipe ini membantu mahasiswa membandingkan jadwal kelas, menyusun draf hingga 24 SKS, dan menyimpan hasil simulasi KRS.
+**[Buka website](https://andrakkkk.github.io/ruang-krs-prd-plus-skill/ruang-krs/)** · **[Bandingkan kedua versi](PERBANDINGAN.md)** · **[Laporan pengujian UX (PDF)](https://drive.google.com/file/d/1a4-Em8VRSjcdbxstBhQ6y27c3b2ZWd_f/view)**
 
-**Worksheet 13** · [Perbandingan PRD Only dan PRD + UX Skill](PERBANDINGAN.md) · [Pengujian UX](pengujian-ux/) · [Laporan akhir (PDF)](https://drive.google.com/file/d/1a4-Em8VRSjcdbxstBhQ6y27c3b2ZWd_f/view) · [Dokumen eksperimen](#dokumen-eksperimen)
+## Penilaian Akhir Worksheet 13
+
+| Poin | Dokumen dan tautan | Isi yang dapat diperiksa |
+|:---:|---|---|
+| **4.1** | [PRD dalam README.md](#product-requirements-document) | Kebutuhan pengguna, tujuan produk, aturan KRS, dan kriteria penerimaan dalam 12 bagian. |
+| **4.2** | [CHANGELOG.md](CHANGELOG.md) | Riwayat pengembangan, perbaikan antarmuka, dan hasil pemeriksaan. |
+| **4.3** | [ACCEPTANCE-CRITERIA.md](ACCEPTANCE-CRITERIA.md) | Skenario uji dan hasil yang diharapkan saat memilih, mengganti, atau menyimpan kelas. |
+| **4.4** | [AGENTS.md](AGENTS.md) | Panduan agen AI untuk membaca spesifikasi, menerapkan perubahan, dan menguji hasilnya. |
+| **4.5** | [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md) | Warna, tipografi, komponen, dan tata letak responsif. |
+| **4.6** | [INTERACTION-SPEC.md](INTERACTION-SPEC.md) | Perilaku tombol, peringatan bentrok, konfirmasi, dan pemulihan kesalahan. |
+| **4.7** | [UX-SPEC.md](UX-SPEC.md) | Tujuan pengguna, struktur lima layar, dan alur penyusunan KRS. |
+| **4.8** | [Kode sumber proyek](ruang-krs/) | Berkas HTML, CSS, JavaScript, dan katalog simulasi berisi 26 mata kuliah dengan 234 kelas. |
+| **4.9** | [Website Ruang KRS](https://andrakkkk.github.io/ruang-krs-prd-plus-skill/ruang-krs/) | Demo interaktif dari pemilihan kelas hingga pemeriksaan hasil tersimpan. |
+| **4.10** | [Perbandingan PRD Only dan PRD + UX Skill](PERBANDINGAN.md) | Enam tangkapan layar yang membandingkan peringatan bentrok, konfirmasi ganti kelas, dan ringkasan SKS. |
+
+**UX Skill** · [Rancang KRS Mobile (SKILL.md)](.agents/skills/rancang-krs-mobile/SKILL.md) memandu penerapan spesifikasi saat merancang dan menguji antarmuka ponsel.
+
+**Contoh perbedaan kedua versi** · Saat mahasiswa mengganti kelas, [PRD Only](https://github.com/Andrakkkk/ruang-krs-prd-only) menampilkan jadwal baru di dialog konfirmasi. PRD + UX Skill menampilkan jadwal **Semula** dan **Pengganti** sekaligus agar mahasiswa dapat memeriksa perubahan sebelum menyetujuinya.
+
+[Hasil pengujian UX](pengujian-ux/) · [Petunjuk menjalankan proyek](#menjalankan-prototipe) · [Struktur aplikasi](#struktur-aplikasi) · [Salinan PRD.md](PRD.md)
+
+---
 
 ## Product Requirements Document
 
@@ -189,21 +210,6 @@ Katalog berisi 26 mata kuliah semester 1, 3, 5, dan 7. Setiap mata kuliah memili
 Untuk demonstrasi utama, pilih Rekayasa Interaksi A. Analisis Data A bertumpang tindih pada Senin 09.00–09.40 WIB. Gunakan Analisis Data B sebagai alternatif, lalu simpan dua pilihan dan periksa total 6 SKS. Uji Desain Produk Digital A saat hanya Rekayasa Interaksi A berada di draf untuk memeriksa batas jam 09.40 WIB. Draf 24 SKS dapat disimpan. Penambahan 3 SKS pada draf tersebut menampilkan proyeksi 27 SKS dan diblokir.
 
 ---
-
-## Dokumen eksperimen
-
-| Dokumen | Peran |
-|---|---|
-| [PRD](PRD.md) | Kebutuhan, ruang lingkup, dan data demo semester 7 |
-| [Spesifikasi UX](UX-SPEC.md) | Struktur lima layar, navigasi, dan alur pengguna |
-| [Sistem desain](DESIGN-SYSTEM.md) | Aturan tampilan, komponen, dan tata letak responsif |
-| [Spesifikasi interaksi](INTERACTION-SPEC.md) | Perilaku pemilihan kelas, umpan balik, dan pemulihan kesalahan |
-| [Kriteria penerimaan](ACCEPTANCE-CRITERIA.md) | Skenario dan hasil yang harus diperiksa |
-| [Panduan agen AI](AGENTS.md) | Urutan membaca spesifikasi, mengerjakan perubahan, dan melaporkan hasil uji |
-| [Perbandingan kedua versi](PERBANDINGAN.md) | Perbedaan pengembangan, alur, dan bukti tampilan yang diuji |
-| [Pengujian UX](pengujian-ux/) | Kuesioner, bukti penyebaran, analisis tiga respons, prioritas perbaikan dan rencana uji ulang |
-
-[Skill Rancang KRS Mobile](.agents/skills/rancang-krs-mobile/SKILL.md) · [Catatan perubahan](CHANGELOG.md)
 
 ## Menjalankan prototipe
 
