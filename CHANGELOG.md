@@ -1,11 +1,17 @@
 # Changelog Ruang KRS
 
+## 19 Desember 2026 · Hasil pengujian Worksheet 13
+
+- Menautkan [laporan akhir](https://drive.google.com/file/d/1a4-Em8VRSjcdbxstBhQ6y27c3b2ZWd_f/view) dan [bukti penyebaran](https://drive.google.com/file/d/1muQc_L1yTmdK-dJQ3GavgGfRErexQg8z/view) dari indeks pengujian.
+- Memperbarui analisis berdasarkan tiga tanggapan Google Forms. Peserta melaporkan enam dari delapan percobaan selesai mandiri, dengan rata-rata kemudahan 4,43 dari 5 untuk tujuh skor.
+- Memisahkan jawaban peserta dari pemeriksaan teknis kedua versi serta merumuskan prioritas dan ukuran keberhasilan uji ulang.
+
 ## 18 Desember 2026 · Evaluasi antarmuka dan perbandingan
 
 - Menambahkan konteks waktu pada pesan bentrok dan dua jadwal pada konfirmasi penggantian kelas.
 - Menyamakan total di navigasi halaman Hasil dengan ringkasan tersimpan. Memperbaiki karakter pemisah di judul dan catatan halaman.
 - Memeriksa bentrok UX301-A dengan UX302-A, penggantian UX302-F ke UX302-B, dan hasil 6 SKS setelah muat ulang pada tampilan 360 piksel. Memeriksa total pada desktop 1280 piksel. Cakupan meliputi bagian utama AC03-01, AC03-03 dan AC06-01. Skenario lain tidak diuji ulang secara menyeluruh.
-- Menambahkan [perbandingan kedua versi](PERBANDINGAN.md) dan [instrumen serta evaluasi UX](pengujian-ux/). Pemeriksaan ini belum mengukur pengalaman mahasiswa.
+- Menambahkan [perbandingan kedua versi](PERBANDINGAN.md) dan [instrumen serta evaluasi UX](pengujian-ux/). Pemeriksaan teknis ini mendokumentasikan perilaku aplikasi.
 
 ## 30 November 2026 · Presentasi progres Worksheet 12
 

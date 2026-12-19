@@ -1,31 +1,34 @@
-# Analisis kuesioner Ruang KRS
+# Analisis hasil kuesioner
 
-[Indeks pengujian](README.md) · [Butir kuesioner](KUESIONER.md) · [Evaluasi antarmuka](ANALISIS-UX.md)
+[Pengujian UX](README.md) · [Instrumen](KUESIONER.md) · [Laporan akhir, hlm. 2–4](https://drive.google.com/file/d/1a4-Em8VRSjcdbxstBhQ6y27c3b2ZWd_f/view)
 
-## Status pada 18 Desember 2026
+Pada 18 Desember 2026, Google Forms mencatat tiga tanggapan dengan kode berbeda. P01 dan P02 berada di semester 7, sedangkan P03 berada di semester 3. Ketiganya pernah menyusun KRS secara mandiri.
 
-Formulir yang dipublikasikan memuat 22 pertanyaan dalam enam bagian. Ringkasan Google Forms menunjukkan **0 jawaban** saat diperiksa. Belum ada dasar untuk menyimpulkan tingkat keberhasilan peserta, kemudahan penggunaan, atau frekuensi masalah. Data latihan tidak disertakan dalam perhitungan.
+## Hasil tiap peserta
 
-| Tugas | Butir | Percobaan peserta tercatat | Keberhasilan mandiri | Skor kemudahan |
-|---|---|---:|---|---|
-| T1 Memilih kelas | 8–11 | 0 | Belum terukur | Belum terukur |
-| T2 Menilai bentrok | 12–15 | 0 | Belum terukur | Belum terukur |
-| T3 Memeriksa hasil | 16–19 | 0 | Belum terukur | Belum terukur |
+Angka dalam tabel menunjukkan kemudahan pada skala 1 (sangat sulit) hingga 5 (sangat mudah). Status selesai mengikuti laporan peserta.
 
-## Metode analisis
+| Peserta | T1 · Pilih kelas | T2 · Nilai bentrok | T3 · Periksa hasil |
+|---|---|---|---|
+| P01 | Mandiri · 5 | Dibantu · 4 | Mandiri · 5 |
+| P02 | Mandiri · 4 | Mandiri · 5 | Mandiri · 5 |
+| P03 | Dibantu · tanpa skor | Mandiri · 3 | Belum mencoba |
 
-1. Periksa persetujuan dan cocokkan satu kode dengan satu sesi. Konfirmasikan tanggapan ganda melalui catatan moderator. Gunakan butir 3–7 untuk mendeskripsikan pengalaman dan perangkat secara agregat.
-2. Kelompokkan butir 8, 12, dan 16 menjadi selesai mandiri, selesai dibantu, mencoba tetapi belum selesai, atau belum mencoba. Cocokkan dengan jawaban verifikasi dan catatan tindakan. Laporkan perbedaan antara pengakuan selesai dan hasil yang diperlihatkan.
-3. Hitung persentase mandiri dengan membagi jumlah selesai mandiri dengan jumlah percobaan yang dijalankan per tugas. Keluarkan kategori belum mencoba. Jika penyebut nol, laporkan belum terukur.
-4. Hitung rata-rata butir 10, 14, dan 18 dari skor 1–5 yang terisi untuk tugas yang dicoba. Cantumkan jumlah skor valid. Gunakan waktu sesi dari pengamatan moderator, karena waktu pengiriman formulir tidak mengukur lama setiap tugas.
-5. Kelompokkan butir 11, 15, 19, dan 20–22 menurut hambatan. Catat jumlah peserta unik, bukti tindakan, dampak, dan cara pemulihan. Gunakan kutipan anonim hanya jika berasal dari tanggapan dan diizinkan.
+## Ringkasan per tugas
 
-## Kriteria verifikasi
+| Tugas | Dicoba | Mandiri | Dibantu | Belum dicoba | Skor terisi | Rata-rata |
+|---|---:|---:|---:|---:|---:|---:|
+| T1 | 3 | 2/3 (66,7%) | 1 | 0 | 2 | 4,50 |
+| T2 | 3 | 2/3 (66,7%) | 1 | 0 | 3 | 4,00 |
+| T3 | 2 | 2/2 (100%) | 0 | 1 | 2 | 5,00 |
+| **Total** | **8** | **6/8 (75%)** | **2** | **1** | **7** | **4,43** |
 
-| Tugas | Hasil yang perlu diamati |
-|---|---|
-| T1 | Rekayasa Interaksi A pada Senin 08.00–09.40 WIB masuk ke draf 3 SKS. |
-| T2 | Peserta menjelaskan bentrok Senin 09.00–09.40 WIB dan mempertahankan kelas pertama. Analisis Data B atau F memenuhi permintaan hari Rabu. Total draf 6 SKS. |
-| T3 | Dua kelas yang dipilih muncul kembali setelah halaman dimuat ulang, dengan total 6 SKS. |
+Sembilan kesempatan menghasilkan delapan percobaan karena P03 belum mencoba T3. Skor T1 milik P03 kosong meskipun tugas dicoba. Rata-rata keseluruhan menggunakan 31 poin dari tujuh skor terisi. Cap waktu formulir menunjukkan kapan jawaban dikirim. Durasi pengerjaan tidak diukur.
 
-Pemeriksaan kedua versi oleh pengembang dijelaskan di [perbandingan](../PERBANDINGAN.md). Kuesioner ini hanya mengarahkan peserta ke versi PRD + UX Skill sehingga hasilnya tidak dapat dipakai untuk menyimpulkan keunggulan salah satu versi pada pengguna.
+## Pemeriksaan jawaban terbuka
+
+- **T1.** Rekayasa Interaksi A berlangsung Senin pukul 08.00–09.40 WIB dan bernilai 3 SKS. P01 menyebut hari, P03 menyebut jam dan bantuan kakak tingkat, sedangkan P02 hanya menjelaskan kelancaran proses. Tidak ada jawaban yang memuat hari dan jam secara lengkap.
+- **T2.** Analisis Data A beririsan pada Senin pukul 09.00–09.40 WIB. Pilihan yang memenuhi permintaan hari Rabu adalah B atau F. P03 melaporkan selesai sendiri, tetapi memilih kelas Senin berdasarkan jumlah kursi. P01 dan P02 tidak menyebut kelas pengganti yang dipilih. Jawaban belum membuktikan ketepatan pilihan akhir.
+- **T3.** P01 menyebut kedua mata kuliah dan 6 SKS tanpa huruf kelas. P02 menilai tampilan setelah muat ulang tanpa menyebut kelas atau jumlah SKS. P03 menyebut 24 SKS dan 0 mata kuliah meski memilih “Belum mencoba”. Jawaban ini perlu diklarifikasi dan tidak dihitung sebagai percobaan.
+
+**Makna hasil.** Angka 75% menggambarkan kemandirian yang dilaporkan peserta. Ketepatan hasil memerlukan verifikasi layar. Hanya versi PRD + UX Skill yang diuji melalui formulir ini. [Perbandingan kedua versi](../PERBANDINGAN.md) menggunakan pemeriksaan teknis tersendiri.

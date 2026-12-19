@@ -30,6 +30,10 @@ Pemeriksaan dilakukan pada salinan lokal, lebar 360 piksel, dengan penyimpanan t
 | Konfirmasi ganti | ![PRD Only saat mengganti kelas](pengujian-ux/bukti-antarmuka/prd-ganti.jpg) | ![UX Skill saat mengganti kelas](pengujian-ux/bukti-antarmuka/skill-ganti.jpg) |
 | Hasil | ![PRD Only sesudah muat ulang](pengujian-ux/bukti-antarmuka/prd-hasil.jpg) | ![UX Skill sesudah muat ulang](pengujian-ux/bukti-antarmuka/skill-hasil.jpg) |
 
+## Hubungan dengan hasil pengujian pengguna
+
+Tiga mahasiswa mengisi [kuesioner untuk versi PRD + UX Skill](pengujian-ux/ANALISIS-KUESIONER.md). Mereka melaporkan enam penyelesaian mandiri dari delapan percobaan. Pada tugas bentrok, satu peserta tetap menyebut kelas Senin yang beririsan. Temuan ini mendukung pengujian lanjutan atas kejelasan alternatif hari Rabu. Karena peserta hanya mencoba satu versi, angka tersebut tidak mengukur selisih kinerja kedua versi.
+
 ## Kesimpulan
 
 Kedua aplikasi memberi hasil akademik yang sama pada alur ini. Revisi UX Skill memperlihatkan konteks keputusan dan memperjelas angka yang merujuk pada hasil tersimpan. Pengaruh perubahan terhadap waktu, kesalahan, atau kemudahan perlu diukur bersama mahasiswa. Durasi pengembangan dan jumlah iterasi desain tidak diukur secara konsisten.
